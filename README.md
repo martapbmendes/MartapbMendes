@@ -9,6 +9,7 @@ Computer Science and Engineering student at Instituto Superior Técnico (LEIC), 
 
 - **Cordivias — Website & Server Development**  
   Designed and developed the company's website, while also implementing and configuring its server infrastructure. Responsible for the end-to-end process, from website development to server setup, deployment and hosting.
+  [Cordivias Website](www.cordivias.com)
 
 - **Agrotimber — Website & Server Development**  
   Currently designing and developing the company's website and implementing its server infrastructure, handling the deployment and hosting setup.
