@@ -8,7 +8,7 @@ Computer Science and Engineering student at Instituto Superior Técnico (LEIC), 
   Contributed to the development of AquaWorks, working on a reverse geocoding project. Developed frontend features using React and JavaScript, backend services using C# and .NET, and database functionality using PostgreSQL and PostGIS. Also worked with REST APIs and Python.
 
 - **Cordivias — Website & Server Development**  
-  Designed and developed the company's website, alongside the implementation and configuration of its hosting server. Worked across the development and deployment process, from building the website to making it accessible online.
+  Designed and developed the company's website, while also implementing and configuring its server infrastructure. Responsible for the end-to-end process, from website development to server setup, deployment and hosting.
 
 - **Agrotimber — Website & Server Development**  
   Currently designing and developing the company's website and implementing its server infrastructure, handling the deployment and hosting setup.
