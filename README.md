@@ -29,4 +29,4 @@ React · .NET · PostgreSQL · PostGIS · REST APIs · Git · GitHub · PostgreS
 
 ### Get in touch
 
-[LinkedIn](https://www.linkedin.com/)  [Email](mailto:martapbmendes@gmail.com)
+[LinkedIn](www.linkedin.com/in/martapbmendes)  [Email](mailto:martapbmendes@gmail.com)
